@@ -1,4 +1,4 @@
-# PixelForge — Galería Web con Protección de IA 🛡️🖼️
+# PixelForge — Galería Web con IA 🛡️🖼️
 
 Aplicación web construida bajo la **Arquitectura XEEL V3** para la exhibición de galerías visuales con mecanismos de protección contra el rastreo automatizado (*scraping*) y el entrenamiento no autorizado de modelos de Inteligencia Artificial.
 
